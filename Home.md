@@ -3,8 +3,10 @@
 > avec cygwin sur Windows
 
 ```bash
-alias VBoxHeadless='/cygdrive/c/Program\ Files/Oracle/VirtualBox/VBoxHeadless.exe'
-alias VBoxManage='/cygdrive/c/Program\ Files/Oracle/VirtualBox/VBoxManage.exe'
-alias vm-start='VBoxHeadless -s "ubuntu LVM"&'
-alias vm-stop='VBoxManage controlvm "ubuntu LVM" poweroff'
+VBOX_HOME=/cygdrive/c/Program\ Files/Oracle/VirtualBox
+VM_UBUNTU="ubuntu LVM"
+alias VBoxHeadless='$VBOX_HOME/VBoxHeadless.exe'
+alias VBoxManage='$VBOX_HOME/VBoxManage.exe'
+alias vm-start='VBoxHeadless -s "VM_UBUNTU"&'
+alias vm-stop='VBoxManage controlvm "VM_UBUNTU" poweroff'
 ```
